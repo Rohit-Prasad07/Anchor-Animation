@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    background-color: black;
+}
+
+body {
+    display: flex;
+    align-items: center;
+   justify-content: space-evenly;
+  
+    anchor-name: --some-anchor;
+}
+
+.box {
+    height: 50px;
+    width: 80px;
+    border: 2px solid black;
+    border-radius:10px ;
+
+
+}
+
+.box:hover {
+    anchor-name: --some-anchor;
+}
+
+.red {
+    background-color: crimson;
+
+}
+
+.blue {
+    background-color: lightseagreen;
+}
+
+.green {
+    background-color: aquamarine;
+}
+
+.anchor {
+    background-color: rgb(156, 158, 161);
+    border-radius: 10px;
+    position: absolute;
+    top: anchor(top);
+    left: anchor(left);
+    right: anchor(right);
+    bottom: anchor(bottom);
+    pointer-events: none;
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: exclusion;
+}
+p{
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+}
